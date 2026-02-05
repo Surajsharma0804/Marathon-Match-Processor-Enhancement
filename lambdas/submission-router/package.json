@@ -1,0 +1,23 @@
+{
+    "name": "submission-router",
+    "version": "1.0.0",
+    "main": "router.js",
+    "scripts": {
+        "build": "tsc",
+        "lint": "eslint .",
+        "test": "jest"
+    },
+    "dependencies": {
+        "@aws-sdk/client-sns": "^3.500.0"
+    },
+    "devDependencies": {
+        "@types/aws-lambda": "^8.10.133",
+        "@types/jest": "^30.0.0",
+        "@types/node": "^20.11.19",
+        "aws-sdk-client-mock": "^4.1.0",
+        "cucumber": "^6.0.7",
+        "jest": "^30.2.0",
+        "ts-jest": "^29.4.6",
+        "typescript": "^5.3.3"
+    }
+}

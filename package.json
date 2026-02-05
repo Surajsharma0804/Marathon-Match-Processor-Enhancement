@@ -1,7 +1,10 @@
 {
   "name": "submission-orchestrator",
   "private": true,
-  "workspaces": ["cdk"],
+  "workspaces": [
+    "cdk",
+    "lambdas/*"
+  ],
   "scripts": {
     "build": "npm run build --workspaces",
     "cdk": "npm run cdk --workspace=cdk",
